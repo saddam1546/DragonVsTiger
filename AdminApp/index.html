@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dragon Vs Tiger</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <h2>🐉 DRAGON <span>VS</span> TIGER 🐅</h2>
+    <div class="coins">🪙 <b id="coins">1000</b></div>
+  </header>
+
+  <main>
+    <section class="battle">
+      <div class="fighter dragon">
+        <div class="avatar">🐉</div>
+        <h2>DRAGON</h2>
+        <p>Player 01</p>
+        <div class="card" id="dragonCard">?</div>
+      </div>
+
+      <div class="versus">
+        <h1>VS</h1>
+        <p id="timer">Ready?</p>
+      </div>
+
+      <div class="fighter tiger">
+        <div class="avatar">🐅</div>
+        <h2>TIGER</h2>
+        <p>Player 02</p>
+        <div class="card" id="tigerCard">?</div>
+      </div>
+    </section>
+
+    <section class="controls">
+      <h3>CHOOSE YOUR SIDE</h3>
+      <div class="choices">
+        <button onclick="choose('dragon')">🐉 DRAGON</button>
+        <button onclick="choose('tie')">⚔️ TIE</button>
+        <button onclick="choose('tiger')">🐅 TIGER</button>
+      </div>
+      <p id="message">Select a side to play</p>
+      <button class="start" onclick="startGame()">START ROUND</button>
+    </section>
+
+    <section class="history">
+      <h3>PREVIOUS RESULTS</h3>
+      <div id="history">No results yet</div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
