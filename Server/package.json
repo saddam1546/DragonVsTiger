@@ -1,0 +1,14 @@
+
+{
+  "name": "dragon-vs-tiger-server",
+  "version": "1.0.0",
+  "description": "Dragon vs Tiger game server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "cors": "^2.8.5"
+  }
+}
