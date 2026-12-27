@@ -6,169 +6,85 @@
 }
 
 body {
-  background: #080b13;
+  background: #090b12;
   color: white;
   font-family: Arial, sans-serif;
-  min-height: 100vh;
+  padding: 18px;
 }
 
-.topbar {
+header {
+  text-align: center;
+  padding: 25px 10px;
   background: #17130d;
-  border-bottom: 2px solid #c99b38;
-  padding: 16px 10px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
+  border: 1px solid #c69b42;
+  border-radius: 15px;
 }
 
-.topbar h2 {
+header h2 {
   color: #f3c65b;
-  font-size: 17px;
+  font-size: 21px;
 }
 
-.topbar h2 span {
-  color: white;
-}
-
-.coins {
-  color: #ffd76a;
-  background: #30230d;
-  padding: 9px;
-  border-radius: 20px;
+header p {
+  color: #aaa;
+  font-size: 11px;
+  margin-top: 8px;
+  letter-spacing: 3px;
 }
 
 main {
-  max-width: 650px;
-  margin: auto;
-  padding: 14px;
+  max-width: 500px;
+  margin: 20px auto;
 }
 
-.battle {
-  display: flex;
-  justify-content: space-around;
-  align-items: center;
-  text-align: center;
-  min-height: 300px;
-  background: radial-gradient(#25202a, #0b0d15);
-  border: 1px solid #94712c;
-  border-radius: 18px;
-  padding: 15px 5px;
-}
-
-.fighter {
-  width: 38%;
-}
-
-.avatar {
-  font-size: 65px;
-  margin-bottom: 8px;
-}
-
-.fighter h2 {
-  font-size: 19px;
-  color: #edbd4e;
-}
-
-.fighter p {
-  color: #aaa;
-  font-size: 12px;
-  margin: 6px;
-}
-
-.dragon .card {
-  border: 3px solid #329bff;
-}
-
-.tiger .card {
-  border: 3px solid #ff8530;
-}
-
-.card {
-  background: linear-gradient(145deg, #fff, #d7d7d7);
-  color: #171717;
-  height: 95px;
-  width: 65px;
-  border-radius: 8px;
-  margin: 12px auto;
-  display: grid;
-  place-items: center;
-  font-size: 32px;
-  font-weight: bold;
-}
-
-.versus {
-  color: #ffd15b;
-}
-
-.versus h1 {
-  font-size: 35px;
-  text-shadow: 0 0 12px #ffb000;
-}
-
-.controls, .history {
-  margin-top: 18px;
-  padding: 18px 12px;
-  border: 1px solid #80632c;
+section {
+  background: #151720;
+  border: 1px solid #68522b;
   border-radius: 15px;
-  background: #14141b;
-  text-align: center;
+  padding: 20px;
+  margin-bottom: 18px;
 }
 
-.controls h3, .history h3 {
-  color: #f5c75d;
-  margin-bottom: 16px;
+section h2 {
+  color: #f3c65b;
+  margin-bottom: 20px;
 }
 
-.choices {
-  display: flex;
-  gap: 7px;
+label {
+  display: block;
+  color: #ddd;
+  margin: 15px 0 7px;
+}
+
+input, select {
+  width: 100%;
+  padding: 13px;
+  border-radius: 8px;
+  border: 1px solid #766039;
+  background: #090b12;
+  color: white;
+  font-size: 15px;
 }
 
 button {
-  cursor: pointer;
-  border: 0;
-  border-radius: 9px;
+  width: 100%;
+  padding: 14px;
+  margin-top: 18px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(90deg, #a87920, #f3cc68);
+  color: #17100a;
+  font-size: 15px;
   font-weight: bold;
-  padding: 13px 5px;
-  flex: 1;
-  background: #302a20;
+}
+
+.logout {
+  background: #652727;
   color: white;
 }
 
-.choices button:first-child {
-  border: 1px solid #2989ee;
-}
-
-.choices button:nth-child(2) {
-  border: 1px solid #d8ad39;
-}
-
-.choices button:last-child {
-  border: 1px solid #f17a32;
-}
-
-button:active {
-  transform: scale(.97);
-}
-
-#message {
-  margin: 16px 0;
-  color: #ffd66d;
-}
-
-.start {
-  width: 100%;
-  background: linear-gradient(90deg, #9b6915, #f5cf69);
-  color: #17100a;
-  font-size: 16px;
-}
-
-#history {
-  color: #ccc;
-  padding: 10px;
-}
-
-@media(max-width:380px) {
-  .avatar { font-size: 48px; }
-  .fighter h2 { font-size: 15px; }
+#loginMessage, #saveMessage {
+  margin-top: 15px;
+  color: #e9c66d;
+  text-align: center;
 }

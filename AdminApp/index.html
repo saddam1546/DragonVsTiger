@@ -2,57 +2,51 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Dragon Vs Tiger</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dragon Tiger Admin</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <header class="topbar">
-    <h2>🐉 DRAGON <span>VS</span> TIGER 🐅</h2>
-    <div class="coins">🪙 <b id="coins">1000</b></div>
-  </header>
+<header>
+  <h2>DRAGON TIGER ADMIN</h2>
+  <p>OWNER CONTROL PANEL</p>
+</header>
 
-  <main>
-    <section class="battle">
-      <div class="fighter dragon">
-        <div class="avatar">🐉</div>
-        <h2>DRAGON</h2>
-        <p>Player 01</p>
-        <div class="card" id="dragonCard">?</div>
-      </div>
+<main>
+  <section class="login" id="login">
+    <h2>Admin Login</h2>
+    <input type="password" id="password" placeholder="Enter password">
+    <button onclick="loginAdmin()">LOGIN</button>
+    <p id="loginMessage"></p>
+  </section>
 
-      <div class="versus">
-        <h1>VS</h1>
-        <p id="timer">Ready?</p>
-      </div>
+  <section id="dashboard" hidden>
+    <h2>Game Settings</h2>
 
-      <div class="fighter tiger">
-        <div class="avatar">🐅</div>
-        <h2>TIGER</h2>
-        <p>Player 02</p>
-        <div class="card" id="tigerCard">?</div>
-      </div>
-    </section>
+    <label>Game Name</label>
+    <input id="gameName" value="Dragon Vs Tiger">
 
-    <section class="controls">
-      <h3>CHOOSE YOUR SIDE</h3>
-      <div class="choices">
-        <button onclick="choose('dragon')">🐉 DRAGON</button>
-        <button onclick="choose('tie')">⚔️ TIE</button>
-        <button onclick="choose('tiger')">🐅 TIGER</button>
-      </div>
-      <p id="message">Select a side to play</p>
-      <button class="start" onclick="startGame()">START ROUND</button>
-    </section>
+    <label>Game Timer (seconds)</label>
+    <input id="gameTimer" type="number" value="3">
 
-    <section class="history">
-      <h3>PREVIOUS RESULTS</h3>
-      <div id="history">No results yet</div>
-    </section>
-  </main>
+    <label>Starting Virtual Points</label>
+    <input id="startingPoints" type="number" value="1000">
 
-  <script src="script.js"></script>
+    <label>Sound</label>
+    <select id="sound">
+      <option value="on">ON</option>
+      <option value="off">OFF</option>
+    </select>
+
+    <button onclick="saveSettings()">SAVE SETTINGS</button>
+    <p id="saveMessage"></p>
+
+    <button class="logout" onclick="logoutAdmin()">LOGOUT</button>
+  </section>
+</main>
+
+<script src="script.js"></script>
 </body>
 </html>
